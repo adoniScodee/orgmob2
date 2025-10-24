@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ORG MOBİLYA — Modern Mobilya</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="ORG MOBİLYA - Modern, şık ve kaliteli mobilya çözümleri." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <img src="logo.svg" alt="ORG MOBİLYA Logo" class="logo">
+      <nav class="nav">
+        <a href="#about">Hakkımızda</a>
+        <a href="#products">Ürünler</a>
+        <a href="#contact">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Modern Tasarım — Kaliteli İşçilik</h1>
+        <p>ORG MOBİLYA ile evinize ve iş yerinize lüks ama sıcak bir dokunuş katın.</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#products">Koleksiyonu Gör</a>
+          <a class="btn-ghost" href="#contact">Bize Ulaş</a>
+        </div>
+      </div>
+      <div class="hero-deco"></div>
+    </section>
+
+    <section id="about" class="section-light">
+      <div class="container">
+        <h2>Hakkımızda</h2>
+        <p>Yerel atölyemizde özenle üretilen mobilyalar; dayanıklı malzeme, modern çizgi ve uygun fiyat anlayışıyla buluşuyor. İster özel üretim, ister hazır ürün — ORG MOBİLYA tarzınızı tamamlar.</p>
+      </div>
+    </section>
+
+    <section id="products" class="section-dark">
+      <div class="container">
+        <h2>Öne Çıkan Ürünler</h2>
+        <div class="gallery">
+          <article class="card">
+            <div class="thumb">Resim</div>
+            <h3>Vela Kanepe</h3>
+            <p>Minimal çizgiler, yüksek konfor.</p>
+            <div class="price">6.500 ₺</div>
+          </article>
+          <article class="card">
+            <div class="thumb">Resim</div>
+            <h3>Aura Yemek Masası</h3>
+            <p>Masif ahşap, el işçiliği.</p>
+            <div class="price">8.200 ₺</div>
+          </article>
+          <article class="card">
+            <div class="thumb">Resim</div>
+            <h3>Linea TV Ünitesi</h3>
+            <p>Şık depolama çözümleri.</p>
+            <div class="price">3.300 ₺</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-contact">
+      <div class="container contact-inner">
+        <div class="contact-card">
+          <h2>İletişim</h2>
+          <p>Mağazamız: Merkez Mah. Örnek Cad. No:1 — Ziyaret için randevu alabilirsiniz.</p>
+          <p>Telefon: <a href="tel:+905551112233">+90 555 111 22 33</a></p>
+          <p>E-posta: <a href="mailto:info@orgmobilya.com">info@orgmobilya.com</a></p>
+        </div>
+        <form class="contact-form" onsubmit="submitForm(event)">
+          <label>Adınız <input type="text" name="name" required></label>
+          <label>Telefon <input type="tel" name="phone"></label>
+          <label>Mesajınız <textarea name="message" rows="4" required></textarea></label>
+          <button class="btn-primary" type="submit">Gönder</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> ORG MOBİLYA — Tüm hakları saklıdır.</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
